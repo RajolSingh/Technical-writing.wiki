@@ -1,0 +1,33 @@
+# How to publish a free WordPress blog
+
+WordPress is the easiest content management system to use that beats all others when it comes to customization. Here are the step-by-step instructions on how to create a blog for free on WordPress.
+
+## Table of content
+
+1. [Steps to creating a free wordpress blog](#steps-to-creating-a-free-wordpress-blog)
+2. [How to publish a blog post](#How-to-publish-a-blog-post)
+
+
+
+## Steps to creating a free wordpress blog
+1. Go to [wordpress.com](https://wordpress.com/)
+
+2. Select start your website
+3. Create your free WordPress account using an email address, username and a strong password.
+4. Enter detailed information about your blog. You'll need to come up with an appropriate name for your blog that will reflect the type of content you'll be publishing there. Then, specify the category to which your content belongs. For example, it can be food, money, parenting, etc. Finally, tell WordPress about your primary goals for creating this blog and then select 'continue'.
+5. choose a blog address. The free wordpress blog always comes with just one address 'home.blog'. Hence, you don't have an option here but to go with it.
+6. Pick the free plan to get started.
+7. You'll be directed to the wordpress dashboard. This is where you can create new posts, pages, manage theme and other customization options. Your free wordpress blog is ready for publishing.
+
+
+## How to publish a blog post
+1. click on Posts > Add new.
+2. You'll be directed to the editorial page where you can write your first blog post. Also choose category and tags before hitting publish.
+3. Go ahead and click on 'publish' at the top-right corner of your screen.
+
+
+
+
+
+
+
