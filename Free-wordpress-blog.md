@@ -13,6 +13,7 @@ WordPress is the easiest content management system to use that beats all others 
 1. Go to [wordpress.com](https://wordpress.com/)
 
 2. Select start your website
+![image](https://github.com/RajolSingh/Technical-writing/blob/main/WordPress.com_%20Create%20a%20Free%20Website%20or%20Blog%20-%20Google%20Chrome%2016-08-2021%2017_38_00%20(3).png)
 3. Create your free WordPress account using an email address, username and a strong password.
 4. Enter detailed information about your blog. You'll need to come up with an appropriate name for your blog that will reflect the type of content you'll be publishing there. Then, specify the category to which your content belongs. For example, it can be food, money, parenting, etc. Finally, tell WordPress about your primary goals for creating this blog and then select 'continue'.
 5. choose a blog address. The free wordpress blog always comes with just one address 'home.blog'. Hence, you don't have an option here but to go with it.
